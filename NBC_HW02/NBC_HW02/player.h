@@ -5,6 +5,8 @@
 
 using namespace std;
 
+class Monster; // 전방 선언
+
 // Player 클래스 정의
 class Player {
 public:
@@ -12,7 +14,11 @@ public:
 
 	// 순수 가상 함수 attck() 생성
 	virtual void attack() = 0;
+
+	// 순수 가상 함수 몬스터 함수
+	virtual void attack(Monster* monster) = 0;
 	void printPlayerStatus();
+
 
 	// getter 함수 (멤버 변수 가져올 때 사용)
 	string getJobName();
